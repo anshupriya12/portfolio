@@ -2,8 +2,7 @@
 
 ## Three directions explored
 
-**A · Plates (chosen).** A scientific atlas / lab notebook. Warm paper, ink, one hot vermilion signal and a verdigris
-secondary. Expressive high-contrast serif display against a precise grotesk and mono "instrument" labels.
+**A · Plates (chosen).** A scientific atlas / lab notebook. Pearl paper, ink, and a single cobalt accent with a mist blue-grey secondary. Expressive high-contrast serif display against a precise grotesk and mono "instrument" labels.
 Graphic language: contour maps, specimen plates, figure captions, registration ticks.
 Motion: a live decision boundary (a classifier being "trained" in the hero) and small instrument figures per project.
 
@@ -21,18 +20,28 @@ A wins on: **originality** (atlas/plate language is rare in portfolios), **techn
 kernel classifier, not decoration), **motion fit** (contours, traces and flows are natural to animate) and
 **accessibility** (ink on paper gives 14:1+ body contrast; dark "inverse" sections are used for rhythm, not as the base).
 
-## System
+## System — Pearl Clean
 
-| Token | Value | Use |
+All colours live in one token layer at the top of `css/site.css` (palette tokens → semantic tokens). Components only
+use the semantic tokens; the dark closing band re-maps them via `.inverse`.
+
+| Palette token | Value | Use |
 | --- | --- | --- |
-| `--paper` | `#ECE7DB` | page background |
-| `--paper-2` / `--paper-3` | `#E3DDCE` / `#D8D1BF` | surfaces, figure grounds |
-| `--ink` | `#16150F` | text, rules, inverse background |
-| `--ink-2` | `#4B483F` | secondary text |
-| `--signal` | `#E2391B` | accent, class A, decision boundary (large type / graphics) |
-| `--signal-deep` | `#B92A10` | accent for small text on paper |
-| `--verdi` | `#1E5B4F` | secondary data colour, class B |
-| inverse | ink bg, paper text, `#FF6A47` signal, `#7FD1B8` verdigris | experience + contact |
+| `--pearl` | `#F5F3EE` | page background (dominant) |
+| `--pearl-band` | `#EFECE6` | quiet alternate section bands |
+| `--white` | `#FFFFFF` | cards and figure grounds |
+| `--stone` | `#DAD6CE` | rules, borders, hairlines |
+| `--mist` | `#B8C4D9` | muted blue-grey: secondary data, contours |
+| `--ink-900` | `#252A30` | primary text, dark closing band |
+| `--grey-600` | `#666B70` | secondary text |
+| `--cobalt` | `#4169E1` | accent: graphics, large type, filled controls |
+| `--cobalt-deep` | `#3558C9` | accent for small text on light grounds (≥ 5:1) |
+| `--cobalt-light` | `#9DB4F5` | accent on the dark band |
+
+Every text/background pair in use meets WCAG AA (body 13:1, secondary ≥ 4.5:1, small accent ≥ 5:1).
+
+**Rhythm.** `--sec-y` (section padding), `--head-gap` (heading → content) and `--block-y` (between blocks) are fluid
+tokens; consecutive plain sections share one gap instead of doubling it.
 
 **Type.** Instrument Serif (display, roman + italic), Geist (text, variable 100–900), Geist Mono (labels, figures).
 All self-hosted from `/fonts`.

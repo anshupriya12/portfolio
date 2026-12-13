@@ -88,16 +88,19 @@
   var pc = $('#plateContours');
   if (pc) {
     var d = '';
-    for (var k = 0; k < 11; k++) {
-      var r0 = 60 + k * 24, pts = [];
+    for (var k = 0; k < 10; k++) {
+      var r0 = 168 + k * 17, pts = [];
       for (var s = 0; s <= 72; s++) {
         var a = s / 72 * 6.2832, r = r0 * (1 + 0.07 * Math.sin(3 * a + k * 0.6) + 0.045 * Math.sin(5 * a - k * 0.9));
-        pts.push((200 + r * Math.cos(a) * 1.0).toFixed(1) + ' ' + (220 + r * Math.sin(a) * 1.0).toFixed(1));
+        pts.push((200 + r * Math.cos(a)).toFixed(1) + ' ' + (200 + r * Math.sin(a)).toFixed(1));
       }
       d += '<path vector-effect="non-scaling-stroke" d="M' + pts.join('L') + 'Z" opacity="' + (0.9 - k * 0.07).toFixed(2) + '"/>';
     }
     pc.innerHTML = d;
   }
+
+  var hint = $('#heroHint');
+  if (hint && window.matchMedia('(pointer: coarse)').matches) hint.textContent = 'Tap to add a sample';
 
   /* ---------- expertise filters ---------- */
   var chips = $$('.fchip'), rows = $('#stackRows'), cur = null;

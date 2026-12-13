@@ -29,9 +29,9 @@
 
     function readColors() {
       var cs = getComputedStyle(canvas);
-      col.ink = cs.getPropertyValue('--ink').trim() || '#16150F';
-      col.sig = cs.getPropertyValue('--signal').trim() || '#E2391B';
-      col.paper = cs.getPropertyValue('--paper').trim() || '#ECE7DB';
+      col.ink = cs.getPropertyValue('--ink').trim() || '#252A30';
+      col.sig = cs.getPropertyValue('--signal').trim() || '#4169E1';
+      col.paper = cs.getPropertyValue('--paper').trim() || '#F5F3EE';
     }
 
     function seedPoints() {

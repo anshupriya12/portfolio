@@ -14,6 +14,7 @@
       col.ink = cs.getPropertyValue('--ink').trim(); col.sig = cs.getPropertyValue('--signal').trim();
       col.paper = cs.getPropertyValue('--paper-2').trim(); col.mute = cs.getPropertyValue('--ink-2').trim();
       col.rule = cs.getPropertyValue('--rule').trim(); col.verdi = cs.getPropertyValue('--verdi').trim();
+      col.onSig = cs.getPropertyValue('--on-signal').trim() || '#FFFFFF';
     }
     function resize() {
       var r = canvas.getBoundingClientRect(); if (!r.width) return;
@@ -111,13 +112,13 @@
       // class read-out
       ctx.fillStyle = col.ink; ctx.fillText('WINDOW', wx, H - 5);
       ctx.fillStyle = col.sig; ctx.fillRect(wx, 8, 108, 20);
-      ctx.fillStyle = '#16150F'; ctx.fillText('ACTIVITY ' + cls + ' / 5', wx + 8, 22);
+      ctx.fillStyle = col.onSig; ctx.fillText('ACTIVITY ' + cls + ' / 5', wx + 8, 22);
     });
   }
 
   /* ---- Fig 3.2 · SAR + optical fusion → land cover (NIT Patna) ---- */
   function sar(canvas) {
-    var PAL = ['#FF6A47', '#E8B04A', '#7FD1B8', '#3F8F7C', '#B8C27A', '#8C7A5B', '#C9C2B0', '#6E7FA8', '#D98C6A'];
+    var PAL = ['#4169E1', '#B8C4D9', '#252A30', '#8FA3E8', '#DAD6CE', '#666B70', '#2F4AA8', '#CBD5EA', '#A9B0B8']; // cobalt / mist / ink / stone family
     setup(canvas, function (s, W, H) {
       s.cs = Math.max(8, Math.round(W / 56)); s.cols = Math.ceil(W / s.cs); s.rows = Math.ceil(H / s.cs); s.cls = [];
       for (var j = 0; j < s.rows; j++) for (var i = 0; i < s.cols; i++) {
@@ -133,7 +134,7 @@
         if (x + s.cs <= sx) { ctx.globalAlpha = .92; ctx.fillStyle = PAL[c]; }
         else {
           var n = hash(i * 977 + j * 131 + fr * 7); ctx.globalAlpha = 1;
-          var g = 38 + c * 6 + n * 70; ctx.fillStyle = 'rgb(' + g + ',' + (g - 2) + ',' + (g - 8) + ')';
+          ctx.fillStyle = col.ink; ctx.globalAlpha = 0.06 + n * 0.32 + c * 0.012;
         }
         ctx.fillRect(x, y, s.cs - 1, s.cs - 1);
       }
@@ -141,7 +142,7 @@
       ctx.fillStyle = col.sig; ctx.fillRect(sx - 1, 0, 2, H);
       ctx.font = '500 10px "Geist Mono",monospace'; ctx.textBaseline = 'alphabetic';
       for (var k = 0; k < 9; k++) { ctx.fillStyle = PAL[k]; ctx.fillRect(W - 14 - (8 - k) * 12, H - 18, 9, 9); }
-      ctx.fillStyle = '#ECE7DB'; ctx.fillText('9 CLASSES', W - 14 - 8 * 12 - 74, H - 10);
+      ctx.fillStyle = col.ink; ctx.fillText('9 CLASSES', W - 14 - 8 * 12 - 74, H - 10);
     });
   }
 

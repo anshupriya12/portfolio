@@ -1,7 +1,7 @@
 # Anshu Priya — Portfolio
 
-A single-page portfolio for an AI / ML engineer, art-directed as a scientific atlas: warm paper, ink, one vermilion
-signal. The hero is a live kernel classifier whose decision boundary is contoured in real time; each project and
+A single-page portfolio for an AI/ML engineer and software developer, art-directed as a scientific atlas: Pearl Clean (`#F5F3EE`) paper, ink and one cobalt
+accent. The hero is a live kernel classifier whose decision boundary is contoured in real time; each project and
 research entry has its own small instrument figure.
 
 **Live:** https://anshu.xenonmedia.in/portfolio/
