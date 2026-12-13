@@ -1,147 +1,463 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js one-page-layout" data-click-ripple-animation="yes">
-
+<html lang="en">
 <head>
-
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Anshu Priya - AI/ML Engineer and DSA enthusiast. Portfolio of machine learning, deep learning and full-stack projects.">
-    <meta name="keywords" content="Anshu Priya, AI, machine learning, deep learning, data structures, algorithms, portfolio">
-    <meta name="author" content="Anshu Priya">
-    <meta name="theme-color" content="#F4F0EB" />
-
-    <title>Anshu Priya | AI/ML Engineer</title>
-
-    <!-- FAV and TOUCH ICONS -->
-    <link rel="shortcut icon" href="images/ico/favicon.ico">
-    <link rel="apple-touch-icon" href="images/ico/apple-touch-icon.png">
-
-    <!-- FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
-    <!-- STYLES -->
-    <link rel="stylesheet" type="text/css" href="css/normalize.css">
-    <link rel="stylesheet" type="text/css" href="css/bootstrap.css">
-    <link rel="stylesheet" type="text/css" href="js/nprogress/nprogress.css">
-    <link rel="stylesheet" type="text/css" href="js/jquery.magnific-popup/magnific-popup.css">
-    <link rel="stylesheet" type="text/css" href="css/fonts/fontello/css/fontello.css">
-    <link rel="stylesheet" type="text/css" href="css/main.css">
-    <link rel="stylesheet" type="text/css" href="css/768.css">
-    <link rel="stylesheet" type="text/css" href="css/custom.css?v=20261015c">
-
-    <!-- INITIAL SCRIPTS -->
-    <script src="js/jquery.js"></script>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anshu Priya — AI / ML Engineer</title>
+<meta name="description" content="Anshu Priya is a Computer Science and AI engineer (Integrated B.Tech + M.Tech, RGIPT) building machine-learning systems: on-device classifiers, satellite-imagery pipelines, multimodal apps and full-stack products.">
+<meta name="author" content="Anshu Priya">
+<meta name="theme-color" content="#ECE7DB">
+<link rel="canonical" href="https://anshu.xenonmedia.in/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anshu Priya — AI / ML Engineer">
+<meta property="og:description" content="Machine learning where it meets real systems: embedded ML, satellite imagery, multimodal AI and full-stack products.">
+<meta property="og:url" content="https://anshu.xenonmedia.in/portfolio/">
+<meta property="og:image" content="https://anshu.xenonmedia.in/portfolio/images/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/ico/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/ico/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="images/ico/apple-touch-icon.png">
+<link rel="preload" href="fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Anshu Priya","url":"https://anshu.xenonmedia.in/portfolio/",
+"jobTitle":"Computer Science and AI student and ML engineer","email":"mailto:panshu222@gmail.com",
+"affiliation":{"@type":"CollegeOrUniversity","name":"Rajiv Gandhi Institute of Petroleum Technology"},
+"knowsAbout":["Machine learning","Deep learning","Natural language processing","Computer vision","Recommendation systems","Embedded ML","Full-stack development"],
+"sameAs":["https://www.linkedin.com/in/anshu-priya-489ab7261","https://github.com/anshupriya12","https://leetcode.com/u/anshupriya12/"]}
+</script>
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-    <a class="skip-link" href="#/about">Skip to content</a>
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-out" viewBox="0 0 12 12"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="i-right" viewBox="0 0 14 14"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+  <symbol id="i-down" viewBox="0 0 14 14"><path d="M7 1v11M3 8l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+</svg>
 
-    <!-- Background drizzle (decorative, never intercepts clicks) -->
-    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+<header class="bar" id="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top" aria-label="Anshu Priya — back to top"><span class="mark" aria-hidden="true">a</span><span>Anshu Priya</span></a>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <ol>
+        <li><a href="#about"><i>01</i>About</a></li>
+        <li><a href="#work"><i>02</i>Work</a></li>
+        <li><a href="#experience"><i>03</i>Research</a></li>
+        <li><a href="#expertise"><i>04</i>Expertise</a></li>
+        <li><a href="#recognition"><i>05</i>Recognition</a></li>
+        <li><a href="#contact"><i>06</i>Contact</a></li>
+      </ol>
+    </nav>
+    <a class="bar-cta" href="#contact">Say hello <svg width="12" height="12" aria-hidden="true"><use href="#i-out"/></svg></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+  <span class="progress" id="progress" aria-hidden="true"></span>
+</header>
 
-    <!-- .home-wrap -->
-    <div class="home-wrap">
+<main id="main">
 
-        <!-- .home-menu : section links (opened by the AJAX page loader in js/main.js) -->
-        <!-- hamburger: only displayed on narrow screens (see css/custom.css), controlled by js/mobile-nav.js -->
-        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-controls="home-menu" aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
-
-        <nav class="home-menu" id="home-menu" aria-label="Main">
-            <a href="about.html" data-slug="about"><span class="item-name">About</span></a>
-            <a href="projects.html" data-slug="projects"><span class="item-name">Projects</span></a>
-            <a href="skills.html" data-slug="skills"><span class="item-name">Skills</span></a>
-            <a href="achievements.html" data-slug="achievements"><span class="item-name">Achievements</span></a>
-            <a href="experience.html" data-slug="experience"><span class="item-name">Experience</span></a>
-            <a href="connect.html" data-slug="connect"><span class="item-name">Connect</span></a>
-        </nav>
-
-        <!-- .hero-copy : one left-aligned column -->
-        <section class="hero-copy" aria-label="Introduction">
-            <p class="hero-role hero-rise" style="--i:0">AI/ML Engineer | DSA Enthusiast</p>
-
-            <a class="profile-badge hero-rise" style="--i:1" href="#/about" aria-label="About Anshu Priya">
-                <span class="avatar"><img src="images/home/icon.jpg" alt="Anshu Priya" /></span>
-                <span class="name-badge">Anshu Priya</span>
-            </a>
-
-            <p class="hero-intro hero-rise" style="--i:2">Strong in Data Structures &amp; Algorithms, with hands-on Machine Learning and AI/ML
-                projects, from medical imaging to NLP.</p>
-
-            <div class="hero-cta hero-rise" style="--i:3">
-                <a class="pp-btn pp-btn-primary" href="#/connect">Connect With Me</a>
-                <a class="pp-btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-            </div>
-        </section>
-
-        <!-- .hero-stage : cut-out portrait with an arch behind it (parallax target = #hero-img) -->
-        <div class="hero-stage" id="hero-stage">
-            <div class="hero-arch" aria-hidden="true"></div>
-            <img id="hero-img" class="hero-portrait" src="images/home/main-photo.png" alt="Portrait of Anshu Priya" draggable="false" />
-        </div>
-
-        <!-- .home-social -->
-        <p class="home-social">
-            <a class="social-link linkedin" href="https://www.linkedin.com/in/anshu-priya-489ab7261" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"></a>
-            <a class="social-link github" href="https://github.com/anshupriya12" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"></a>
-            <a class="social-link instagram" href="https://www.instagram.com/__mmxyz__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"></a>
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-label="Introduction">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="hero-cap mono" id="heroCap">
+    <span>Fig. 0 — A decision boundary, trained live</span>
+    <span class="row">
+      <button class="chip" id="brush" type="button" aria-label="Brush class: ink"><span class="dot" id="brushDot"></span><span id="brushLbl">Brush · Class A</span></button>
+      <button class="chip" id="fieldReset" type="button">Reset</button>
+      <button class="chip" id="fieldPause" type="button" aria-pressed="false">Pause</button>
+    </span>
+    <span>Move to perturb · click to add a sample</span>
+  </div>
+  <div class="wrap hero-in">
+    <p class="eyebrow mono"><b>Portfolio 2026</b><span>Integrated B.Tech CSE + M.Tech AI</span><span>RGIPT · Expected 2027</span></p>
+    <div>
+      <h1 aria-label="Anshu Priya">
+        <span class="line" aria-hidden="true"><span class="ch" style="--i:0">A</span><span class="ch" style="--i:1">n</span><span class="ch" style="--i:2">s</span><span class="ch" style="--i:3">h</span><span class="ch" style="--i:4">u</span></span>
+        <span class="line it" aria-hidden="true"><em><span class="ch" style="--i:0">P</span><span class="ch" style="--i:1">r</span><span class="ch" style="--i:2">i</span><span class="ch" style="--i:3">y</span><span class="ch" style="--i:4">a</span></em></span>
+      </h1>
+      <div class="grid hero-grid">
+        <p class="lede rv" style="--d:6">
+          <span class="sr">Computer science and AI engineer. I build on-device classifiers, satellite-imagery pipelines, multimodal stylists and full-stack products.</span>
+          <span aria-hidden="true">Computer science &amp; AI engineer. I build <span class="roller" id="roller"><span><span>on-device classifiers</span><span>satellite pipelines</span><span>multimodal stylists</span><span>full-stack products</span></span></span> — and the software around them.</span>
         </p>
-
-        <!-- .home-footer -->
-        <p class="home-footer">&copy; 2026 Anshu Priya</p>
-
-        <!-- FULL SCREEN TOGGLE -->
-        <div class="full-screen-wrap" role="button" aria-label="Toggle full screen" tabindex="0">
-            <div class="top-left"></div>
-            <div class="top-left-horiz"></div>
-            <div class="top-right"></div>
-            <div class="top-right-horiz"></div>
-            <div class="bottom-left"></div>
-            <div class="bottom-left-horiz"></div>
-            <div class="bottom-right"></div>
-            <div class="bottom-right-horiz"></div>
+        <div class="ctas rv" style="--d:7">
+          <a class="btn solid down" href="#work">See the work <svg width="14" height="14" aria-hidden="true"><use href="#i-down"/></svg></a>
+          <a class="btn" href="resume.pdf" download>Résumé (PDF) <svg width="14" height="14" aria-hidden="true"><use href="#i-right"/></svg></a>
         </div>
-
+      </div>
     </div>
-    <!-- .home-wrap -->
-
-
-    <!-- .one-page-content : section panels are loaded here -->
-    <div class="one-page-content">
-
-        <a href="./" class="close-page" aria-label="Close page">
-            <span class="close-text"></span>
-        </a>
-
-        <div class="content-wrap"></div>
-
+  </div>
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><span class="n"><span data-count="96.5" data-dec="2">96.50</span><sup>%</sup></span><span class="l mono">Land-cover accuracy · 9 classes</span></li>
+        <li><span class="n"><span data-count="85">85</span><sup>%</sup></span><span class="l mono">On-device activity recognition</span></li>
+        <li><span class="n"><span data-count="9000" data-sep="1">9,000</span><sup>+</sup></span><span class="l mono">Products in the retrieval index</span></li>
+        <li><span class="n">1<small>st</small></span><span class="l mono">Smart India Hackathon 2024 · national</span></li>
+      </ul>
     </div>
+  </div>
+</section>
 
-    <!-- page transition overlays -->
-    <div class="overlay overlay-1"></div>
-    <div class="overlay overlay-2"></div>
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about" aria-labelledby="about-t">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="idx mono">01 / About</span><span class="draw"></span>
+      <h2 class="title" id="about-t"><span class="mask"><span>An engineer who</span></span> <span class="mask" style="--d:1"><span>likes the <em>messy</em> part.</span></span></h2>
+    </header>
+    <div class="grid about-grid">
+      <figure class="plate rv">
+        <div class="plate-art ticks">
+          <span class="disc" aria-hidden="true"></span>
+          <svg class="contours" id="plateContours" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <img src="images/portrait.webp" width="620" height="885" alt="Portrait of Anshu Priya" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="cap mono"><b>Plate I</b> — Anshu Priya</figcaption>
+      </figure>
+      <div class="about-copy">
+        <p class="lead rv">I turn ideas into practical, reliable software — and I like it most when the input is <em>messy</em>: sensor streams, satellite bands, clinical tables.</p>
+        <p class="body rv" style="--d:1">I’m an Integrated Dual Degree student in Computer Science and Artificial Intelligence at RGIPT. My work spans embedded ML, satellite imagery, recommendation systems and full-stack web, on top of a foundation in data structures, algorithms, OOP, databases and operating systems that keeps the engineering honest.</p>
+        <ul class="interests rv" style="--d:2" aria-label="Interests">
+          <li class="tag">Machine learning</li><li class="tag">Deep learning</li><li class="tag">NLP</li><li class="tag">Generative &amp; multimodal AI</li>
+          <li class="tag">Agentic AI</li><li class="tag">Research</li><li class="tag">Full-stack</li><li class="tag">Data science</li>
+        </ul>
+      </div>
+      <div class="drivers">
+        <div class="driver rv"><span class="no mono">i.</span><h3>AI &amp; machine learning</h3><p>Models for vision, language and tabular data — from transfer learning to on-device inference.</p></div>
+        <div class="driver rv" style="--d:1"><span class="no mono">ii.</span><h3>Data structures &amp; algorithms</h3><p>A strong base in DSA, OOP, DBMS and operating systems that shapes how I write efficient code.</p></div>
+        <div class="driver rv" style="--d:2"><span class="no mono">iii.</span><h3>AI that ships</h3><p>From an AI fashion stylist to a safety-system classifier on an ESP32 — practical applications first.</p></div>
+        <div class="driver rv" style="--d:3"><span class="no mono">iv.</span><h3>Research &amp; experiments</h3><p>Hands-on research on satellite imagery, and hackathons where ideas get tested fast.</p></div>
+      </div>
+      <div class="edu rv">
+        <span class="when mono">Nov 2022 — May 2027</span>
+        <h3>Integrated Dual Degree <em>B.Tech CSE · M.Tech Artificial Intelligence</em></h3>
+        <p class="where"><b>7.59</b>CGPA · Rajiv Gandhi Institute of Petroleum Technology (RGIPT), an Institution of National Importance akin to the IITs.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- SCRIPTS -->
-    <script src="js/tween-max.js"></script>
-    <script src="js/jquery-address.js"></script>
-    <script src="js/nprogress/nprogress.js"></script>
-    <script src="js/jquery-isotope.js"></script>
-    <script src="js/imagesloaded.js"></script>
-    <script src="js/jquery-fitvids.js"></script>
-    <script src="js/jquery.magnific-popup/jquery-magnific-popup.js"></script>
-    <script src="js/jquery-easing.js"></script>
-    <script src="js/jquery-validate.js"></script>
-    <script src="js/resize-sensor.js"></script>
-    <script src="js/jquery-sticky-sidebar.js"></script>
-    <script src="js/main.js?v=20261012"></script>
-    <script src="js/hero-effects.js?v=20261012"></script>
-    <script src="js/mobile-nav.js?v=20261013"></script>
+<!-- ============ WORK ============ -->
+<section class="sec" id="work" aria-labelledby="work-t" style="padding-top:0">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="idx mono">02 / Selected work</span><span class="draw"></span>
+      <h2 class="title" id="work-t"><span class="mask"><span>Things I’ve</span></span> <span class="mask" style="--d:1"><span><em>built</em> &amp; tested.</span></span></h2>
+    </header>
 
+    <!-- 01 Drip.AI -->
+    <article class="study" id="drip">
+      <div class="grid study-grid">
+        <div class="study-top">
+          <span class="study-no rv">01</span>
+          <h3 class="name rv" style="--d:1">Drip<em>.AI</em></h3>
+          <p class="kind mono rv" style="--d:2"><span>Multimodal recommender</span><span>·</span><span>Women’s AI fashion stylist</span></p>
+        </div>
+        <figure class="fig ticks rv">
+          <canvas data-fig="embed" role="img" aria-label="Animated schematic: a query point moving through an embedding space while its nearest product neighbours light up."></canvas>
+          <figcaption class="cap mono" style="position:absolute;left:14px;bottom:10px;margin:0"><b>Fig. 2.1</b> — Retrieval in embedding space (schematic)</figcaption>
+        </figure>
+        <div class="text">
+          <p class="statement rv">A stylist that can <em>see</em> an outfit, critique it, and then go and find what’s missing.</p>
+          <dl class="facts-l rv">
+            <div><dt class="mono">Brief</dt><dd>Upload an outfit for a style critique, rating and persona; tag a wardrobe; or upload one garment and get product picks for the missing pieces.</dd></div>
+            <div><dt class="mono">Approach</dt><dd><b>FashionCLIP</b> for garment understanding and <b>Qwen2.5-VL-3B</b> for multimodal outfit analysis, feeding a retrieval pipeline over <b>MongoDB Atlas</b>.</dd></div>
+            <div><dt class="mono">Outcome</dt><dd>Context-aware recommendations across <b>9,000+ products</b>, conditioned on persona, colour theory and occasion.</dd></div>
+          </dl>
+          <ul class="stack rv" aria-label="Technologies"><li>Python</li><li>Streamlit</li><li>FashionCLIP</li><li>Qwen2.5-VL-3B</li><li>MongoDB Atlas</li><li>Docker</li><li>Recommendation systems</li></ul>
+          <div class="links rv"><a class="ulink" href="https://github.com/anshupriya12/Drip-AI" target="_blank" rel="noopener">Source on GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 Elites Hub -->
+    <article class="study flip" id="elites">
+      <div class="grid study-grid">
+        <div class="study-top">
+          <span class="study-no rv">02</span>
+          <h3 class="name rv" style="--d:1">Elites<em> Hub</em></h3>
+          <p class="kind mono rv" style="--d:2"><span>Full-stack platform</span><span>·</span><span>Luxury property rentals</span></p>
+        </div>
+        <figure class="fig ticks rv">
+          <svg class="svgfig" viewBox="0 0 800 550" role="img" aria-labelledby="elT">
+            <title id="elT">Schematic of the Elites Hub request flow: browser to Express with Passport authentication, MongoDB Atlas and Cloudinary storage, and a Razorpay order created and its payment signature verified server-side before the booking status is updated.</title>
+            <g class="ln" opacity=".18"><path d="M0 275H800M400 0V550"/></g>
+            <!-- nodes -->
+            <g>
+              <rect class="fp ln" x="40" y="60" width="170" height="64"/><text x="56" y="88">Browser</text><text x="56" y="106" class="dim">EJS views</text>
+              <rect class="fp ln" x="315" y="60" width="170" height="64"/><text x="331" y="88">Express.js</text><text x="331" y="106" class="dim">Passport.js auth</text>
+              <rect class="fp ln" x="590" y="60" width="170" height="64"/><text x="606" y="88">MongoDB Atlas</text><text x="606" y="106" class="dim">Mongoose models</text>
+              <rect class="fp ln" x="590" y="226" width="170" height="64"/><text x="606" y="254">Cloudinary</text><text x="606" y="272" class="dim">Listing images</text>
+              <rect class="fp ln" x="315" y="360" width="170" height="64"/><text x="331" y="388">Razorpay</text><text x="331" y="406" class="dim">Test-mode orders</text>
+              <rect class="fl" x="40" y="360" width="170" height="64"/><text x="56" y="388" style="fill:var(--paper)">Booking status</text><text x="56" y="406" style="fill:var(--paper);opacity:.6">Tracked server-side</text>
+            </g>
+            <!-- connectors -->
+            <g class="ln flowln" opacity=".55">
+              <path d="M210 92H315"/><path d="M485 92H590"/><path d="M485 110C540 140 540 220 590 250"/>
+              <path d="M400 124V360"/><path d="M315 392H210"/>
+            </g>
+            <!-- travellers -->
+            <circle class="pulse-dot" r="4.5" style="offset-path:path('M210 92H315')"/>
+            <circle class="pulse-dot" r="4.5" style="offset-path:path('M485 92H590');--dl:.9s"/>
+            <circle class="pulse-dot" r="4.5" style="offset-path:path('M400 124V360');--dl:1.6s"/>
+            <circle class="pulse-dot" r="4.5" style="offset-path:path('M315 392H210');--dl:2.4s"/>
+            <!-- step markers -->
+            <g>
+              <g transform="translate(262 70)"><circle r="10" style="fill:#B92A10"/><text x="0" y="3" text-anchor="middle" style="fill:#fff">1</text></g>
+              <g transform="translate(537 70)"><circle r="10" style="fill:#B92A10"/><text x="0" y="3" text-anchor="middle" style="fill:#fff">2</text></g>
+              <g transform="translate(400 230)"><circle r="10" style="fill:#B92A10"/><text x="0" y="3" text-anchor="middle" style="fill:#fff">3</text></g>
+              <g transform="translate(262 372)"><circle r="10" style="fill:#B92A10"/><text x="0" y="3" text-anchor="middle" style="fill:#fff">4</text></g>
+            </g>
+            <g>
+              <text x="40" y="480">1 · Sign up / sign in, search by city and price</text>
+              <text x="40" y="500">2 · CRUD on listings, reviews and ratings</text>
+              <text x="430" y="480">3 · Server-side Razorpay order creation</text>
+              <text x="430" y="500">4 · Payment-signature verification → booking status</text>
+            </g>
+          </svg>
+          <figcaption class="cap mono" style="position:absolute;left:14px;top:10px;margin:0"><b>Fig. 2.2</b> — Booking &amp; payment flow (schematic)</figcaption>
+        </figure>
+        <div class="text">
+          <p class="statement rv">Property rental, taken <em>all the way</em> to a verified payment.</p>
+          <dl class="facts-l rv">
+            <div><dt class="mono">Brief</dt><dd>A web app for discovering and booking luxury vacation properties: sign up, list properties with images and pricing, leave reviews and ratings, pay online.</dd></div>
+            <div><dt class="mono">Approach</dt><dd>Node.js, Express and EJS on <b>MongoDB Atlas</b>, with <b>Passport.js</b> authentication, <b>Cloudinary</b> images and city-based search with price filtering.</dd></div>
+            <div><dt class="mono">Outcome</dt><dd>Deployed on Render. <b>Razorpay</b> test-mode bookings use server-side orders and signature verification; automated tests cover authentication, booking and payment validation.</dd></div>
+          </dl>
+          <ul class="stack rv" aria-label="Technologies"><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Mongoose</li><li>Passport.js</li><li>EJS</li><li>Cloudinary</li><li>Razorpay</li></ul>
+          <div class="links rv">
+            <a class="ulink" href="https://elites-hub-f6nu.onrender.com/" target="_blank" rel="noopener">Live demo <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+            <a class="ulink" href="https://github.com/anshupriya12/Elites_Hub" target="_blank" rel="noopener">Source on GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- experiments -->
+    <div class="exp-head">
+      <h3 class="rv">Field <em>experiments</em></h3>
+      <p class="rv" style="--d:1">Focused AI / ML projects — each one a small, complete pipeline from data to prediction.</p>
+    </div>
+    <div class="lab">
+      <article class="lab-row rv" id="cervical">
+        <span class="lab-no mono">03</span>
+        <div class="lab-name"><span class="mono sig">Deep learning · Computer vision</span><h3>Cervical Cancer Detection</h3></div>
+        <div class="lab-d">
+          <p>Classifies Pap smear cell images into <b>five</b> cervical cell types using transfer learning — an ImageNet-pretrained <b>ResNet101V2</b>, fine-tuned on 128×128 images.</p>
+          <ul class="stack"><li>TensorFlow</li><li>Keras</li><li>OpenCV</li><li>NumPy</li><li>Pandas</li><li>scikit-learn</li></ul>
+          <a class="ulink" href="https://github.com/anshupriya12/Cervical_Cancer_Detection" target="_blank" rel="noopener">Source on GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="lab-fig">
+          <svg class="svgfig" viewBox="0 0 240 180" role="img" aria-label="Schematic: a 128 by 128 cell image passes through a ResNet101V2 backbone and is assigned to one of five classes.">
+            <rect class="ln fp" x="14" y="62" width="44" height="44"/>
+            <circle class="ln" cx="36" cy="84" r="14"/><circle class="fs" cx="38" cy="82" r="5"/>
+            <text x="14" y="124">128×128</text>
+            <path class="ln" d="M62 84h14"/>
+            <g class="ln fp"><rect x="82" y="44" width="10" height="80"/><rect x="96" y="52" width="10" height="64"/><rect x="110" y="60" width="10" height="48"/><rect x="124" y="68" width="10" height="32"/></g>
+            <text x="82" y="140">ResNet101V2</text><text x="82" y="152" class="dim">ImageNet</text>
+            <path class="ln" d="M138 84h22"/>
+            <g class="cyc">
+              <g style="--k:0"><rect class="fl" x="166" y="44" width="56" height="10"/><text x="166" y="40">cls 1</text></g>
+              <g style="--k:1"><rect class="fl" x="166" y="66" width="56" height="10"/><text x="166" y="62" opacity="0">.</text></g>
+              <g style="--k:2"><rect class="fl" x="166" y="88" width="56" height="10"/></g>
+              <g style="--k:3"><rect class="fl" x="166" y="110" width="56" height="10"/></g>
+              <g style="--k:4"><rect class="fl" x="166" y="132" width="56" height="10"/></g>
+            </g>
+            <text x="166" y="160">5 cell types</text>
+          </svg>
+        </div>
+      </article>
+
+      <article class="lab-row rv" id="heart">
+        <span class="lab-no mono">04</span>
+        <div class="lab-name"><span class="mono sig">Deep learning · Healthcare data</span><h3>Heart Disease Prediction</h3></div>
+        <div class="lab-d">
+          <p>A Keras dense network that predicts heart disease from <b>11 clinical indicators</b> — age, chest pain type, cholesterol, max heart rate, ST slope — trained on a <b>918-record</b> dataset.</p>
+          <ul class="stack"><li>Keras</li><li>scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Jupyter</li></ul>
+          <a class="ulink" href="https://github.com/anshupriya12/HeartDiseasePrediction" target="_blank" rel="noopener">Source on GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="lab-fig">
+          <svg class="svgfig" id="heartNet" viewBox="0 0 240 180" role="img" aria-label="Schematic: eleven input features feed a dense neural network that outputs a heart-disease prediction."></svg>
+        </div>
+      </article>
+
+      <article class="lab-row rv" id="fake">
+        <span class="lab-no mono">05</span>
+        <div class="lab-name"><span class="mono sig">NLP · Text classification</span><h3>Fake News Detection</h3></div>
+        <div class="lab-d">
+          <p>Classifies news articles as reliable or potentially unreliable: text cleaning, stemming and <b>TF-IDF</b> features feed a <b>Logistic Regression</b> model, with a predictor for new articles.</p>
+          <ul class="stack"><li>NLTK</li><li>TF-IDF</li><li>Logistic Regression</li><li>scikit-learn</li><li>Pandas</li></ul>
+          <a class="ulink" href="https://github.com/anshupriya12/Fake_News_Detection" target="_blank" rel="noopener">Source on GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="lab-fig">
+          <svg class="svgfig" viewBox="0 0 240 180" role="img" aria-label="Schematic: a tokenised article becomes TF-IDF weights, which a logistic function maps to reliable or potentially unreliable.">
+            <g class="ln fp">
+              <rect class="tok" style="--k:0" x="14" y="22" width="34" height="14"/><rect class="tok" style="--k:1" x="54" y="22" width="22" height="14"/><rect class="tok" style="--k:2" x="82" y="22" width="40" height="14"/>
+              <rect class="tok" style="--k:3" x="128" y="22" width="28" height="14"/><rect class="tok" style="--k:4" x="162" y="22" width="36" height="14"/><rect class="tok" style="--k:5" x="204" y="22" width="22" height="14"/>
+            </g>
+            <text x="14" y="16">Stem + tokenise</text>
+            <g class="fl">
+              <rect class="bar-grow" style="--k:0" x="25" y="56" width="12" height="46"/><rect class="bar-grow" style="--k:1" x="59" y="76" width="12" height="26"/><rect class="bar-grow" style="--k:2" x="97" y="66" width="12" height="36"/>
+              <rect class="bar-grow" style="--k:3" x="135" y="86" width="12" height="16"/><rect class="bar-grow" style="--k:4" x="173" y="60" width="12" height="42"/><rect class="bar-grow" style="--k:5" x="209" y="82" width="12" height="20"/>
+            </g>
+            <path class="ln" d="M14 102h212"/><text x="14" y="114">TF-IDF weights</text>
+            <path class="sg" d="M14 168C70 168 80 128 120 128S170 128 226 128" style="stroke-dasharray:none"/>
+            <text x="14" y="146">Logistic regression</text>
+            <text x="150" y="168" class="dim">reliable / unreliable</text>
+          </svg>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="sec inverse exp" id="experience" aria-labelledby="exp-t">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="idx mono">03 / Experience &amp; research</span><span class="draw"></span>
+      <h2 class="title" id="exp-t"><span class="mask"><span>Field work,</span></span> <span class="mask" style="--d:1"><span>summer <em>2025</em>.</span></span></h2>
+    </header>
+    <div class="panels">
+      <article class="panel rv">
+        <figure class="fig">
+          <canvas data-fig="signal" role="img" aria-label="Animated schematic: IMU, magnetometer and barometer traces scroll past while a window classifier labels the current activity, one of five."></canvas>
+          <figcaption class="cap mono" style="position:absolute;left:14px;top:10px;margin:0"><b>Fig. 3.1</b> — Sensor stream → class (schematic)</figcaption>
+        </figure>
+        <div class="panel-body">
+          <div class="panel-top mono"><span>May — Jul 2025</span><span>New Delhi</span></div>
+          <div><h3>Machine Learning <em>Intern</em></h3><p class="org mono" style="margin-top:14px">Hypertangent Technologies · IIT Delhi</p></div>
+          <div class="metric"><span class="n"><span data-count="85">85</span>%</span><span class="l mono">Accuracy · on-device, real-time</span></div>
+          <ul class="pts">
+            <li>Engineered an embedded ML pipeline for an <b>ESP32</b>-based safety system, processing IMU, magnetometer and barometer data to classify <b>five work-at-height activities at 20&nbsp;Hz</b>.</li>
+            <li>Optimised and deployed <b>Random Forest</b> and <b>Isolation Forest</b> models in C++ for on-device inference — enabling real-time activity recognition, anomaly detection and safety alerts.</li>
+          </ul>
+          <ul class="stack" aria-label="Technologies"><li>ESP32</li><li>C++</li><li>Random Forest</li><li>Isolation Forest</li><li>Embedded ML</li></ul>
+        </div>
+      </article>
+      <article class="panel rv" style="--d:1">
+        <figure class="fig">
+          <canvas data-fig="sar" role="img" aria-label="Animated schematic: noisy radar texture on the left resolves into a nine-class land-cover map as a scan line sweeps across."></canvas>
+          <figcaption class="cap mono" style="position:absolute;left:14px;top:10px;margin:0"><b>Fig. 3.2</b> — SAR + optical → land cover (schematic)</figcaption>
+        </figure>
+        <div class="panel-body">
+          <div class="panel-top mono"><span>May — Jul 2025</span><span>Patna</span></div>
+          <div><h3>Research <em>Intern</em></h3><p class="org mono" style="margin-top:14px">National Institute of Technology Patna</p></div>
+          <div class="metric"><span class="n">≤&thinsp;<span data-count="96.5" data-dec="2">96.50</span>%</span><span class="l mono">Accuracy · nine land-cover classes</span></div>
+          <ul class="pts">
+            <li>Built an end-to-end satellite-imagery classification pipeline with <b>XGBoost, Random Forest and 1D-CNN</b> to classify nine land-cover categories.</li>
+            <li>Fused <b>Sentinel-1A SAR</b> and <b>Sentinel-2B optical</b> data, preprocessing heterogeneous sensor data and generating high-resolution land-cover maps for visualisation.</li>
+          </ul>
+          <ul class="stack" aria-label="Technologies"><li>XGBoost</li><li>Random Forest</li><li>1D-CNN</li><li>Sentinel-1A SAR</li><li>Sentinel-2B</li><li>Sensor fusion</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERTISE ============ -->
+<section class="sec" id="expertise" aria-labelledby="ex-t">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="idx mono">04 / Technical expertise</span><span class="draw"></span>
+      <h2 class="title" id="ex-t"><span class="mask"><span>The toolkit,</span></span> <span class="mask" style="--d:1"><span>and <em>where it ran.</em></span></span></h2>
+    </header>
+    <div class="filters rv" role="group" aria-label="Highlight tools by project or role">
+      <span class="mono">Show what I used in</span>
+      <button class="fchip" type="button" aria-pressed="false" data-f="drip">Drip.AI</button>
+      <button class="fchip" type="button" aria-pressed="false" data-f="elites">Elites Hub</button>
+      <button class="fchip" type="button" aria-pressed="false" data-f="cerv">Cervical</button>
+      <button class="fchip" type="button" aria-pressed="false" data-f="heart">Heart</button>
+      <button class="fchip" type="button" aria-pressed="false" data-f="fake">Fake News</button>
+      <button class="fchip" type="button" aria-pressed="false" data-f="hyper">Hypertangent</button>
+      <button class="fchip" type="button" aria-pressed="false" data-f="nit">NIT Patna</button>
+    </div>
+    <div class="stack-rows" id="stackRows">
+      <div class="srow rv"><h3>Languages<span>Write</span></h3>
+        <ul><li data-u="drip elites cerv heart fake">Python</li><li data-u="hyper">C++</li><li data-u="elites">JavaScript</li><li>HTML/CSS</li></ul></div>
+      <div class="srow rv"><h3>AI / ML<span>Think</span></h3>
+        <ul><li data-u="drip cerv heart fake hyper nit">Machine learning</li><li data-u="cerv heart nit">Deep learning</li><li data-u="heart cerv">Neural networks</li><li data-u="cerv">Transfer learning</li><li data-u="cerv">Computer vision</li><li data-u="fake">NLP</li><li data-u="drip">Recommendation systems</li><li>Federated learning</li></ul></div>
+      <div class="srow rv"><h3>Libraries &amp; frameworks<span>Build</span></h3>
+        <ul><li data-u="cerv">TensorFlow</li><li data-u="cerv heart">Keras</li><li>PyTorch</li><li data-u="cerv heart fake">scikit-learn</li><li>Transformers</li><li data-u="cerv">OpenCV</li><li data-u="fake">NLTK</li><li data-u="cerv heart fake">NumPy / Pandas</li><li>React</li><li data-u="elites">Node.js</li></ul></div>
+      <div class="srow rv"><h3>Data &amp; tools<span>Ship</span></h3>
+        <ul><li data-u="drip elites">MongoDB</li><li data-u="elites">Git</li><li>GitHub</li><li data-u="drip">Docker</li><li>Google Colab</li><li data-u="heart">Jupyter</li><li>VS Code</li></ul></div>
+      <div class="srow rv"><h3>Core CS<span>Foundations</span></h3>
+        <ul><li>Data structures &amp; algorithms</li><li>OOP</li><li>Operating systems</li><li>DBMS</li><li>Computer networks</li><li>Computer architecture</li></ul></div>
+      <div class="srow also rv"><h3>Also in the stack<span>From the projects</span></h3>
+        <ul><li data-u="drip">Streamlit</li><li data-u="drip">FashionCLIP</li><li data-u="drip">Qwen2.5-VL</li><li data-u="elites">Express</li><li data-u="elites">Passport.js</li><li data-u="elites">Razorpay</li><li data-u="elites">Cloudinary</li><li data-u="elites">EJS</li><li data-u="nit">XGBoost</li><li data-u="nit">1D-CNN</li><li data-u="hyper nit">Random Forest</li><li data-u="hyper">Isolation Forest</li><li data-u="hyper">ESP32</li><li data-u="nit">Sensor fusion</li></ul></div>
+    </div>
+    <div class="strengths">
+      <div class="strength rv"><span class="mono">Core strength</span><h3>Strong in <em>data structures &amp; algorithms</em></h3><p>Solid command of data structures, algorithms and complexity analysis, backed by OOP, DBMS, operating systems and networks.</p>
+        <a class="ulink" style="align-self:flex-start" href="https://leetcode.com/u/anshupriya12/" target="_blank" rel="noopener">LeetCode profile <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
+      <div class="strength rv" style="--d:1"><span class="mono">Core strength</span><h3>Strong in <em>AI &amp; machine learning</em></h3><p>Hands-on machine learning and deep learning across medical imaging, healthcare data, NLP, satellite imagery and embedded systems.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECOGNITION ============ -->
+<section class="sec recog" id="recognition" aria-labelledby="rc-t">
+  <div class="wrap">
+    <header class="sec-head">
+      <span class="idx mono">05 / Achievements</span><span class="draw"></span>
+      <h2 class="title" id="rc-t"><span class="mask"><span>Tested under</span></span> <span class="mask" style="--d:1"><span><em>pressure.</em></span></span></h2>
+    </header>
+    <div class="awards">
+      <article class="award rv"><span class="yr">2026</span><h3>Women Who Master <em>Hackathon</em></h3><p>Selected for and participated individually in the Zonal Round.</p>
+        <div class="meta"><span class="badge mono">Zonal round</span><a class="ulink" href="https://drive.google.com/file/d/16Gyj1Q-ODds2smuSuXTMfJnqYutKuEV6/view?usp=sharing" target="_blank" rel="noopener">Certificate <svg aria-hidden="true"><use href="#i-out"/></svg></a></div></article>
+      <article class="award rv"><span class="yr">2025</span><h3>NASA Space Apps Challenge — <em>Global Nominee</em></h3><p>Selected among the top global nominees for the international stage of the world’s largest annual hackathon.</p>
+        <div class="meta"><span class="badge mono">Global</span><a class="ulink" href="https://drive.google.com/drive/u/1/folders/1hHHBXpcSob4iLYkJNSCog5ZG1bqK6SE-?q=sharedwith:public%20parent:1hHHBXpcSob4iLYkJNSCog5ZG1bqK6SE-" target="_blank" rel="noopener">View proof <svg aria-hidden="true"><use href="#i-out"/></svg></a></div></article>
+      <article class="award rv"><span class="yr">2024</span><h3>Smart India Hackathon — <em>Winner</em></h3><p>Secured 1st place nationally for a Blockchain &amp; Cybersecurity solution under the NTRO ministry challenge.</p>
+        <div class="meta"><span class="badge fill mono">1st place · National</span><a class="ulink" href="https://drive.google.com/file/d/18Usq9KOB-I2uLZOX5RCDg-IOFcV664dc/view?usp=sharing" target="_blank" rel="noopener">Certificate <svg aria-hidden="true"><use href="#i-out"/></svg></a></div></article>
+      <article class="award rv"><span class="yr m">PRMO</span><h3>Pre-Regional Mathematical Olympiad — <em>Qualified</em></h3><p>Qualified the first stage of the Indian Mathematical Olympiad Programme.</p>
+        <div class="meta"><span class="badge mono">Mathematics</span></div></article>
+    </div>
+    <div class="beyond">
+      <p class="lead rv">Beyond the coursework: a habit of <em>solving problems for fun</em> — algorithms on LeetCode, and ideas stress-tested in hackathons.</p>
+      <div class="links rv" style="--d:1">
+        <a class="ulink" href="https://leetcode.com/u/anshupriya12/" target="_blank" rel="noopener">LeetCode <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+        <a class="ulink" href="https://github.com/anshupriya12?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact inverse" id="contact" aria-labelledby="ct-t">
+  <canvas id="field2" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <header class="sec-head" style="margin-bottom:0">
+      <span class="idx mono">06 / Get in touch</span><span class="draw"></span>
+    </header>
+    <h2 id="ct-t"><span class="mask"><span>Let’s build</span></span> <span class="mask" style="--d:1"><span><em>something.</em></span></span></h2>
+    <p class="sub rv">Open to internships, research collaborations and interesting problems in AI, machine learning and software engineering.</p>
+    <div class="mail rv">
+      <a class="addr" id="mailAddr" href="mailto:panshu222@gmail.com">panshu222@gmail.com</a>
+      <button class="copy" id="copyMail" type="button" data-state="idle">Copy address</button>
+    </div>
+    <nav class="reach rv" aria-label="Contact links">
+      <a href="https://www.linkedin.com/in/anshu-priya-489ab7261" target="_blank" rel="noopener"><span class="mono">Network</span><strong>LinkedIn <svg aria-hidden="true"><use href="#i-out"/></svg></strong><small>anshu-priya-489ab7261</small></a>
+      <a href="https://github.com/anshupriya12" target="_blank" rel="noopener"><span class="mono">Code</span><strong>GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></strong><small>anshupriya12</small></a>
+      <a href="https://leetcode.com/u/anshupriya12/" target="_blank" rel="noopener"><span class="mono">Problems</span><strong>LeetCode <svg aria-hidden="true"><use href="#i-out"/></svg></strong><small>anshupriya12</small></a>
+      <a href="resume.pdf" download><span class="mono">Document</span><strong>Résumé <svg aria-hidden="true"><use href="#i-out"/></svg></strong><small>PDF · 1 page</small></a>
+    </nav>
+    <footer class="foot mono">
+      <span>© 2026 Anshu Priya</span>
+      <a href="mailto:22cs2020@rgipt.ac.in">22cs2020@rgipt.ac.in</a>
+      <a href="https://www.instagram.com/__mmxyz__/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </div>
+</section>
+</main>
+
+<script src="js/field.js"></script>
+<script src="js/figures.js"></script>
+<script src="js/site.js"></script>
 </body>
-
 </html>
