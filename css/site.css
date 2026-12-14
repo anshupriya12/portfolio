@@ -511,3 +511,11 @@ h2.title.one-line{font-size:min(var(--t-h2),calc((100vw - 2 * var(--margin)) / 1
 .hero h1 .line:nth-child(2){padding-left:clamp(0px,19vw,30rem)}
 .hero h1{padding-bottom:.3em}
 @media (max-width:860px),(max-aspect-ratio:1/1){.hero h1 .line:nth-child(2){padding-left:14vw}}
+
+/* section headings: two stacked lines on phones; from tablet up the two halves sit side by side and only wrap if they must */
+@media (min-width:768px){
+  .js .sec-head h2.title .mask{display:inline-block;vertical-align:top}
+}
+@media (min-width:1024px){
+  .sec-head h2.title{white-space:nowrap}
+}
