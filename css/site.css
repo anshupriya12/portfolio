@@ -184,9 +184,9 @@ h2.title em{color:var(--signal-deep)}
 /* ---------- about ---------- */
 .about-grid{row-gap:var(--block-y)}
 .plate{grid-column:1 / span 5;position:relative}
-.plate-art{position:relative;aspect-ratio:1;background:var(--paper-2);overflow:hidden;border:1px solid var(--rule);display:grid;place-items:center}
+.plate-art{position:relative;aspect-ratio:1;overflow:hidden;display:grid;place-items:center}
 .plate-art svg.contours{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--ink);stroke-width:1;opacity:.28}
-.plate-art .photo{position:relative;width:74%;aspect-ratio:1;border-radius:50%;outline:1px solid var(--ink);outline-offset:10px}
+.plate-art .photo{position:relative;width:92%;aspect-ratio:1;border-radius:50%;outline:1px solid var(--ink);outline-offset:3px}
 .plate-art .photo img{width:100%;height:100%;object-fit:contain;object-position:center;display:block;border-radius:50%}
 .ticks::before,.ticks::after{content:"";position:absolute;width:14px;height:14px;pointer-events:none;border:1px solid var(--ink)}
 .ticks::before{left:-1px;top:-1px;border-right:0;border-bottom:0}
@@ -503,3 +503,11 @@ h2.title em{color:var(--signal-deep)}
 @media (max-width:720px){
   .contact canvas{opacity:.42}
 }
+
+/* about title: one line, scaled to the container so the wording never wraps */
+h2.title.one-line{font-size:min(var(--t-h2),calc((100vw - 2 * var(--margin)) / 14.2));white-space:nowrap}
+.js h2.title.one-line .mask{display:inline-block;vertical-align:top}
+/* hero name: second line sits further right and the descender of the y gets its own room above the intro copy */
+.hero h1 .line:nth-child(2){padding-left:clamp(0px,19vw,30rem)}
+.hero h1{padding-bottom:.3em}
+@media (max-width:860px),(max-aspect-ratio:1/1){.hero h1 .line:nth-child(2){padding-left:14vw}}
